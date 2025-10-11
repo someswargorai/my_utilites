@@ -11,7 +11,7 @@ export const PersonalCards = () => {
   return (
     <div>
       <input {...register("address")} placeholder="address" />
-      {errors.address && <p style={{ color: "red" }}>{errors.address.message}</p>}
+      {errors.address && <p style={{ color: "red" }}></p>}
     </div>
   );
 };

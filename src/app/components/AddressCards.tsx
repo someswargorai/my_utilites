@@ -11,7 +11,7 @@ export const AddressCards = () => {
   return (
     <div>
       <input {...register("name")} placeholder="Name" />
-      {errors.name && <p style={{ color: "red" }}>{errors.name.message}</p>}
+      {errors.name && <p style={{ color: "red" }}></p>}
     </div>
   );
 };
