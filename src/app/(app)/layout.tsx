@@ -23,7 +23,7 @@ export default async function RootLayout({children}: Readonly<{children: React.R
   console.log("User token:", token?.value);
 
   if (!token) {
-    redirect("/login");
+    redirect("/auth/login");
   }
 
   const DecodedToken=jwtDecode(token?.value);
