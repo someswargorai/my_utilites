@@ -52,7 +52,11 @@ export default function Page() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#f8fbff] to-[#e6f0ff] p-6">
+      
+       {/* filters */}
       <div className="grid grid-cols-1 sm:grid-cols-5 gap-3 mb-8 bg-white p-4 rounded-xl shadow-md">
+
+       
         <div className="col-span-1">
           <input
             type="text"
@@ -83,6 +87,7 @@ export default function Page() {
         </div>
       </div>
 
+      {/* profile design */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 bg-white rounded-2xl shadow-lg p-6 max-w-6xl mx-auto">
         {/* Left Section */}
         <div className="col-span-1 flex flex-col items-center sm:items-start gap-6 border-r border-gray-200 pr-4">
@@ -206,7 +211,8 @@ export default function Page() {
           </div>
         </div>
       </div>
-
+ 
+      {/* pagination */}
       <div>
         <table className="w-full mt-7">
           <thead className="bg-white p-8 h-[50px] border-b border-t border-gray-300">
@@ -216,6 +222,7 @@ export default function Page() {
                   type="checkbox"
                   checked={selectedIds.length === data.length}
                   onChange={handleSelectAll}
+                  className="accent-black w-4 h-4 cursor-pointer"
                 />
               </th>
               <th className="text-center">Name</th>
@@ -224,10 +231,6 @@ export default function Page() {
             </tr>
           </thead>
           <tbody> 
-            {/* 0 10
-                10 20
-
-            */}
             {data?.slice((currentPage-1)* limit, limit*currentPage)?.map((data)=>(
               <>
                 <tr key={data.index}>
@@ -236,6 +239,7 @@ export default function Page() {
                       type="checkbox"
                       checked={selectedIds.includes(data.index)}
                       onChange={() => selectedIdsFunc(data.index)}
+                      className="accent-black w-4 h-4 cursor-pointer"
                     />
                   </td>
                   <td className="px-3 py-3 text-center border-gray-300 border-b">
