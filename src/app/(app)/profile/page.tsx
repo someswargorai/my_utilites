@@ -38,10 +38,10 @@ export default function Page() {
   };
 
   const handleSelectAll = () => {
-    if (selectedIds.length === 100) {
+    if (selectedIds.length === data.length) {
       setSelectedIds([]);
     } else {
-      for (let i = 0; i < 100; i++) {
+      for (let i = 0; i < data.length; i++) {
         setSelectedIds((prev) => [...prev, i]);
       }
     }
@@ -214,7 +214,7 @@ export default function Page() {
               <th>
                 <input
                   type="checkbox"
-                  checked={selectedIds.length === 10}
+                  checked={selectedIds.length === data.length}
                   onChange={handleSelectAll}
                 />
               </th>
